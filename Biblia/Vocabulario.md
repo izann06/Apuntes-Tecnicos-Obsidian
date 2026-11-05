@@ -135,4 +135,26 @@ Era un patio o espacio abierto interior, rodeado de muros o columnas, que formab
 
 Era el tribunal supremo de los judíos, formado por 71 miembros: sumos sacerdotes, ancianos y escribas. Funcionaba como el Tribunal Constitucional, el parlamento y el Consejo de Estado a la vez. Tenía autoridad sobre todos los asuntos religiosos y legales del pueblo judío, aunque bajo la supervisión de Roma. Fue este consejo el que juzgó y condenó a Jesús por blasfemia antes de entregarlo a Pilato.
 
-pretorio,nona,hiel,sepulcro
+**Pretorio**
+
+Era el palacio o residencia oficial del gobernador romano cuando visitaba una ciudad. En Jerusalén era donde Poncio Pilato se instalaba durante las fiestas judías para mantener el orden. Fue el lugar donde Jesús fue interrogado por Pilato, donde los soldados le torturaron y donde se decidió su crucifixión.
+
+
+**La hora Nona**
+
+En el sistema de horas romanas, el día empezaba al amanecer (hora prima, la primera). La hora nona era, por tanto, la novena hora contada desde la salida del sol, lo que equivale aproximadamente a las tres de la tarde. Es la hora exacta en que Jesús murió en la cruz, según el Evangelio de Mateo.
+
+
+**Hiel**
+
+Era una sustancia amarga y tóxica, probablemente mezclada con vino, que los soldados romanos ofrecieron a Jesús antes de crucificarle. Actuaba como un analgésico rudimentario para atenuar el dolor. Jesús la probó pero no la bebió, cumpliendo así la profecía del Salmo 69:21 y eligiendo afrontar el sufrimiento con plena conciencia.
+
+
+**Sepulcro**
+
+Era la tumba donde se enterraba a los muertos. En aquella época y cultura, los sepulcros solían ser cuevas naturales o habitaciones excavadas en la roca, selladas con una piedra grande en la entrada. El sepulcro de Jesús era uno nuevo, prestado por José de Arimatea, en el que nadie había sido enterrado antes.
+
+
+**Galilea**
+
+Era la región norte de Israel, alejada de la capital Jerusalén y considerada zona de segunda categoría por los religiosos del sur. Era una zona con mucha mezcla de culturas y razas, por lo que los judíos del sur la miraban con desprecio. Sin embargo, fue allí donde Jesús creció, vivió y llamó a sus doce apóstoles, y fue allí donde se apareció resucitado a sus discípulos.

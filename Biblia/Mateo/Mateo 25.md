@@ -1,4 +1,3 @@
-
 ### Parábola de las diez vírgenes (Mateo 25:1-13)
 
 - **Explicación:** Jesús compara el reino de los cielos con diez vírgenes que salen a esperar al novio. Cinco son prudentes y llevan aceite extra; cinco son insensatas y no llevan suficiente. El novio tarda, todas se quedan dormidas, y cuando llega a medianoche, las insensatas se quedan sin aceite y llegan tarde: la puerta ya está cerrada. La lección es directa: "Velad, pues, porque no sabéis el día ni la hora" (v.13).

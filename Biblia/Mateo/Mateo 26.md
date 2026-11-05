@@ -1,5 +1,3 @@
-# Mateo 26
-
 ### Consejo secreto del Sanedrín (Mateo 26:1-5)
 
 - **Explicación:** Mientras Jesús anuncia a sus discípulos que en dos días será crucificado, los sumos sacerdotes y los ancianos se reúnen en secreto en casa de Caifás para planear cómo arrestarle y matarle. Pero deciden que no sea durante la fiesta de Pascua para evitar un levantamiento popular. El contraste es brutal: Jesús habla abiertamente de su muerte mientras sus enemigos la planean en las sombras.
